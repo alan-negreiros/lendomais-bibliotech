@@ -6,10 +6,12 @@ Catálogo de livros com API em Node.js/Express (Service Pattern), PostgreSQL e f
 
 | Item | URL |
 | --- | --- |
-| Frontend (Render) | _a preencher_ |
-| API (Render) | _a preencher_ |
-| Imagem do frontend (Docker Hub) | _a preencher_ |
-| Imagem do backend (Docker Hub) | _a preencher_ |
+| Frontend (Render) | https://lendomais-web-64kd.onrender.com |
+| API (Render) | https://lendomais-api-3quq.onrender.com (livros em `/api/books`) |
+| Imagem do frontend (Docker Hub) | https://hub.docker.com/r/alancaue/lendomais-frontend |
+| Imagem do backend (Docker Hub) | https://hub.docker.com/r/alancaue/lendomais-backend |
+
+> No plano gratuito do Render, os serviços hibernam quando ficam sem acesso: a primeira requisição pode levar cerca de um minuto.
 
 ## Rodando localmente
 
@@ -22,10 +24,10 @@ Frontend em http://localhost:8080 e API em http://localhost:3001/api/books.
 ## Publicando as imagens
 
 ```bash
-docker build --platform linux/amd64 -t <usuario>/lendomais-backend:1.0.0 ./backend
-docker build --platform linux/amd64 -t <usuario>/lendomais-frontend:1.0.0 ./frontend
-docker push <usuario>/lendomais-backend:1.0.0
-docker push <usuario>/lendomais-frontend:1.0.0
+docker build --platform linux/amd64 -t alancaue/lendomais-backend:1.0.0 ./backend
+docker build --platform linux/amd64 -t alancaue/lendomais-frontend:1.0.0 ./frontend
+docker push alancaue/lendomais-backend:1.0.0
+docker push alancaue/lendomais-frontend:1.0.0
 ```
 
 ## Variáveis de ambiente no Render
